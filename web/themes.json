@@ -24,6 +24,7 @@
   { "id": "holiday-xmas-dark", "label": "Christmas Dark", "group": "Holiday", "colors": ["#0B1A1F", "#E8C468", "#FF4D4D"] },
   { "id": "holiday-snowy-light", "label": "Snowy Christmas Light", "group": "Holiday", "colors": ["#CFE6F7", "#FFFFFF", "#B3122E"] },
   { "id": "holiday-snowy-dark", "label": "Snowy Christmas Dark", "group": "Holiday", "colors": ["#0B1630", "#EAF2FF", "#FFC46B"] },
+  { "id": "wedding-gatsby", "label": "NYE Wedding · Gatsby Gold", "group": "Wedding", "colors": ["#0B0B0C", "#C9A24B", "#EBCB7E"] },
   { "id": "jazz-neon", "label": "After Hours", "group": "Jazz", "colors": ["#120C10", "#FF5FA2", "#5FE3FF"] },
   { "id": "brunch-skyline", "label": "Brunch · Skyline", "group": "Jazz", "colors": ["#E9B43C", "#2B2A28", "#F6D480"] },
   { "id": "brunch-ticket", "label": "Brunch · Ticket", "group": "Jazz", "colors": ["#2A9499", "#FBEFDD", "#1C1C1C"] },

@@ -32,6 +32,7 @@
   import HolidayXmasDark from './themes/HolidayXmasDark.svelte';
   import HolidaySnowyLight from './themes/HolidaySnowyLight.svelte';
   import HolidaySnowyDark from './themes/HolidaySnowyDark.svelte';
+  import WeddingGatsby from './themes/WeddingGatsby.svelte';
 
   // Theme names, groups and colours live in web/themes.json (shared with the
   // server and the control page). The Mid-Century family is drawn by one
@@ -66,6 +67,7 @@
     'holiday-xmas-dark': HolidayXmasDark,
     'holiday-snowy-light': HolidaySnowyLight,
     'holiday-snowy-dark': HolidaySnowyDark,
+    'wedding-gatsby': WeddingGatsby,
   };
   // Every theme is drawn on a fixed 1920x1080 stage and scaled to the screen,
   // so the layout is identical on every 16:9 TV. The page around it takes the
